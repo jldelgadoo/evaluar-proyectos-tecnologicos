@@ -1,3 +1,5 @@
+[![Evaluar proyectos tecnológicos. Portada violeta con un gráfico de escenarios de inversión.](assets/cover.svg)](SKILL.md)
+
 # Evaluar proyectos tecnológicos
 
 Una skill en español para decidir si conviene financiar, pilotear, reformular, postergar o descartar una inversión en IA, software, infraestructura o modernización. La evaluación identifica la alternativa preferida, el supuesto que puede cambiar la decisión y la evidencia necesaria para comprometer recursos.
@@ -27,6 +29,10 @@ python3 scripts/proyectos.py plantilla RUTA_NUEVA.xlsx
 python3 scripts/proyectos.py auditar-excel LIBRO_COMPLETADO.xlsx
 python3 scripts/proyectos.py auditar ARCHIVO.csv [--tasa-anual TASA_DECIMAL]
 ```
+
+## Pruébala con un caso
+
+> Evalúa si conviene automatizar el registro de solicitudes internas. Compara mantener el proceso actual, pilotear en un área e implementar en toda la organización. Explicita qué ahorro se convertiría en caja, qué supuesto podría cambiar la decisión y qué medirías durante el piloto.
 
 ## Recursos del método
 
