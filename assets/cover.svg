@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+  <title id="title">Evaluar proyectos tecnológicos</title>
+  <desc id="desc">Un gráfico abstracto de columnas representa la comparación de escenarios de inversión.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#2d214a"/>
+    </pattern>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#b89bfa"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h1440v480H0z" fill="#130e22"/>
+  <path d="M0 0h1440v480H0z" fill="url(#grid)"/>
+  <path d="M44 44h774v392H44z" fill="#18102a"/>
+  <path d="M820 46h570v388H820z" fill="#6f3cff"/>
+  <path d="M820 46h570v388H820z" fill="url(#dots)" opacity=".35"/>
+  <path d="M44 44h1346v392H44zM820 44v392" fill="none" stroke="#5a477c" stroke-width="2"/>
+  <g font-family="Menlo, Consolas, monospace" fill="#e5ddcf">
+    <text x="86" y="104" font-size="23" letter-spacing="2">INVERSIÓN · ESCENARIOS · PILOTO</text>
+    <text x="86" y="401" font-size="22" letter-spacing="3">JLDELGADO.TECH</text>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#f7eee0" font-size="72" font-weight="900" letter-spacing="-2">
+    <text x="82" y="210">Evaluar proyectos</text>
+    <text x="82" y="291">tecnológicos</text>
+  </g>
+  <path d="M86 352h646" stroke="#6f3cff" stroke-width="4"/>
+  <g>
+    <path d="M893 324h427M912 136v188" stroke="#f7eee0" stroke-opacity=".65" fill="none" stroke-width="2"/>
+    <g fill="#261453" stroke="#e5ddcf" stroke-width="2">
+      <path d="M949 278h46v46h-46z"/>
+      <path d="M1017 247h46v77h-46z"/>
+      <path d="M1085 266h46v58h-46z"/>
+      <path d="M1153 205h46v119h-46z"/>
+      <path d="M1221 163h46v161h-46z" fill="#f7eee0"/>
+    </g>
+    <path d="M972 250l68-43 68 13 68-52 68-46" fill="none" stroke="#f7eee0" stroke-width="3"/>
+    <g fill="#f7eee0"><circle cx="972" cy="250" r="5"/><circle cx="1040" cy="207" r="5"/><circle cx="1108" cy="220" r="5"/><circle cx="1176" cy="168" r="5"/><circle cx="1244" cy="122" r="7"/></g>
+  </g>
+</svg>
