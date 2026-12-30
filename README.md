@@ -1,3 +1,5 @@
+> **Reemplazado.** Esta versión se mantiene solo como referencia. La versión 2, válida para cualquier tipo de proyecto (no solo tecnológico), está en [jldelgadoo/evaluar-proyectos](https://github.com/jldelgadoo/evaluar-proyectos).
+
 [![Evaluar proyectos tecnológicos. Portada violeta con un gráfico de escenarios de inversión.](assets/cover.svg)](SKILL.md)
 
 # Evaluar proyectos tecnológicos
